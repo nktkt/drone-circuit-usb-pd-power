@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+
+# uv lock (reproducible from pyproject.toml)
+# Uncomment if you prefer not to commit the lock file:
+# uv.lock
+
+# Generated output (reproducible via `uv run python main.py`)
+output/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/

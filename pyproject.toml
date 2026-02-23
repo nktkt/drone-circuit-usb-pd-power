@@ -1,0 +1,8 @@
+[project]
+name = "drone-power-circuit"
+version = "0.1.0"
+description = "USB-C PD power supply circuit for drone (5V/3A + 3.3V/1A)"
+requires-python = ">=3.12"
+dependencies = [
+    "circuit-synth>=0.12.0",
+]
